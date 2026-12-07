@@ -1,0 +1,960 @@
+[
+  {
+    "seed": {
+      "scene": "joint-clear",
+      "mode": "joint",
+      "rule_version": 1,
+      "seed": {
+        "front": {
+          "u": 0,
+          "l": 0
+        },
+        "back": {
+          "u": 0,
+          "l": 0
+        },
+        "anchors": {
+          "A": 8,
+          "B": 8
+        }
+      }
+    },
+    "steps": [
+      {
+        "command": "tick",
+        "args": {
+          "e": 8,
+          "f": "1/2",
+          "vent": false
+        },
+        "checks": {
+          "entries": {
+            "radiation": [
+              {
+                "incidence": "4",
+                "q": "4",
+                "r": "0",
+                "bypass": "4",
+                "overflow": "0",
+                "state": "CLEAR"
+              }
+            ],
+            "thermal": [
+              {
+                "conduction": "1/4",
+                "front": {
+                  "u": "15/4"
+                },
+                "back": {
+                  "u": "1/4"
+                }
+              }
+            ],
+            "connection": [
+              {
+                "demand": "7/4"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": {
+      "scene": "joint-saturated",
+      "mode": "joint",
+      "rule_version": 1,
+      "seed": {
+        "front": {
+          "u": 0,
+          "l": 0
+        },
+        "back": {
+          "u": 0,
+          "l": 0
+        },
+        "anchors": {
+          "A": 8,
+          "B": 8
+        }
+      }
+    },
+    "steps": [
+      {
+        "command": "tick",
+        "args": {
+          "e": 8,
+          "f": 1,
+          "vent": false
+        },
+        "checks": {
+          "entries": {
+            "radiation": [
+              {
+                "incidence": "8",
+                "q": "4",
+                "r": "0",
+                "bypass": "0",
+                "overflow": "4",
+                "state": "SATURATED"
+              }
+            ],
+            "thermal": [
+              {
+                "conduction": "1/4",
+                "front": {
+                  "u": "15/4"
+                },
+                "back": {
+                  "u": "1/4"
+                }
+              }
+            ],
+            "connection": [
+              {
+                "demand": "7/4"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "command": "tick",
+        "args": {
+          "e": 8,
+          "f": "1/2",
+          "vent": false
+        },
+        "checks": {
+          "entries": {
+            "radiation": [
+              {
+                "r": "15/16",
+                "state": "CLEAR"
+              }
+            ],
+            "thermal": [
+              {
+                "conduction": "105/256",
+                "front": {
+                  "u": "1639/256"
+                },
+                "back": {
+                  "u": "169/256"
+                }
+              }
+            ],
+            "connection": [
+              {
+                "demand": "735/256"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": {
+      "scene": "joint-open",
+      "mode": "joint",
+      "rule_version": 1,
+      "seed": {
+        "front": {
+          "u": 12,
+          "l": 2
+        },
+        "back": {
+          "u": 0,
+          "l": 0
+        },
+        "anchors": {
+          "A": 8,
+          "B": 8
+        }
+      }
+    },
+    "steps": [
+      {
+        "command": "tick",
+        "args": {
+          "e": 0,
+          "f": 1,
+          "vent": true
+        },
+        "checks": {
+          "entries": {
+            "thermal": [
+              {
+                "r": "3",
+                "conduction": "9/16",
+                "evaporation": [
+                  "71/64",
+                  "0"
+                ],
+                "migration": "71/256",
+                "condensation": [
+                  "0",
+                  "71/256"
+                ],
+                "back": {
+                  "u": "143/128"
+                },
+                "exhaust": "213/256",
+                "pressure": "0",
+                "front": {
+                  "h": "2"
+                },
+                "chip": false
+              }
+            ],
+            "connection": [
+              {
+                "detached": false,
+                "anchors": {
+                  "A": {
+                    "state": "ACTIVE"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": {
+      "scene": "joint-closed",
+      "mode": "joint",
+      "rule_version": 1,
+      "seed": {
+        "front": {
+          "u": 12,
+          "l": 2
+        },
+        "back": {
+          "u": 0,
+          "l": 0
+        },
+        "anchors": {
+          "A": 8,
+          "B": 8
+        }
+      }
+    },
+    "steps": [
+      {
+        "command": "tick",
+        "args": {
+          "e": 0,
+          "f": 1,
+          "vent": false
+        },
+        "checks": {
+          "entries": {
+            "thermal": [
+              {
+                "r": "3",
+                "conduction": "9/16",
+                "evaporation": [
+                  "71/64",
+                  "0"
+                ],
+                "migration": "71/256",
+                "condensation": [
+                  "0",
+                  "71/256"
+                ],
+                "back": {
+                  "u": "143/128"
+                },
+                "exhaust": "0",
+                "pressure": "213/256",
+                "front": {
+                  "h": "1",
+                  "u": "199/64",
+                  "l": "57/128",
+                  "v": "213/512"
+                },
+                "chip": true
+              }
+            ],
+            "fragments": [
+              {
+                "h": "1",
+                "u": "199/64",
+                "l": "57/128",
+                "v": "213/512"
+              }
+            ],
+            "connection": [
+              {
+                "detached": true,
+                "anchors": {
+                  "A": {
+                    "state": "DETACHED"
+                  },
+                  "B": {
+                    "generation": 1,
+                    "state": "ACTIVE"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "command": "lining replace",
+        "args": {},
+        "error": "NOT_COLD"
+      },
+      {
+        "command": "tick",
+        "args": {
+          "e": 0,
+          "f": 1,
+          "vent": true
+        },
+        "checks": {
+          "entries": {
+            "thermal": [
+              {
+                "r": "199/128",
+                "conduction": "85/512",
+                "exhaust": "213/1024",
+                "front": {
+                  "u": "711/512",
+                  "v": "0"
+                },
+                "back": {
+                  "u": "435/256",
+                  "v": "0"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "command": "lining replace",
+        "args": {},
+        "checks": {
+          "entries": {
+            "removals": [
+              {
+                "h": "1",
+                "u": "711/512"
+              }
+            ],
+            "maintenance": [
+              {
+                "layers": {
+                  "front": 2,
+                  "back": 1
+                },
+                "anchors": {
+                  "A": 1,
+                  "B": 1
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "command": "anchor replace",
+        "args": {
+          "slot": "A",
+          "capacity": 8
+        },
+        "checks": {
+          "entries": {
+            "maintenance": [
+              {
+                "anchors": {
+                  "A": 2,
+                  "B": 1
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": {
+      "scene": "joint-supported",
+      "mode": "joint",
+      "rule_version": 1,
+      "seed": {
+        "front": {
+          "u": 0,
+          "l": 0
+        },
+        "back": {
+          "u": 0,
+          "l": 0
+        },
+        "anchors": {
+          "A": "3/4",
+          "B": 2
+        }
+      }
+    },
+    "steps": [
+      {
+        "command": "tick",
+        "args": {
+          "e": 8,
+          "f": "1/2",
+          "vent": false
+        },
+        "checks": {
+          "entries": {
+            "thermal": [
+              {
+                "conduction": "1/4",
+                "front": {
+                  "u": "15/4"
+                },
+                "back": {
+                  "u": "1/4"
+                }
+              }
+            ],
+            "connection": [
+              {
+                "demand": "7/4"
+              }
+            ],
+            "rounds": [
+              {
+                "loads": {
+                  "A": {
+                    "load": "7/8"
+                  },
+                  "B": {
+                    "load": "7/8"
+                  }
+                },
+                "broken": [
+                  "A"
+                ]
+              },
+              {
+                "loads": {
+                  "B": {
+                    "load": "7/4"
+                  }
+                },
+                "broken": []
+              }
+            ]
+          },
+          "state": "READY"
+        }
+      }
+    ]
+  },
+  {
+    "seed": {
+      "scene": "anchor-supported",
+      "mode": "anchor",
+      "rule_version": 1,
+      "seed": {
+        "anchors": {
+          "A": "3/4",
+          "B": 2
+        }
+      }
+    },
+    "steps": [
+      {
+        "command": "anchor tick",
+        "args": {
+          "theta_front": "15/16",
+          "theta_back": "1/16",
+          "chip": false
+        },
+        "checks": {
+          "state": "READY",
+          "entries": {
+            "connection": [
+              {
+                "demand": "7/4"
+              }
+            ],
+            "rounds": [
+              {
+                "loads": {
+                  "A": {
+                    "load": "7/8"
+                  },
+                  "B": {
+                    "load": "7/8"
+                  }
+                },
+                "broken": [
+                  "A"
+                ]
+              },
+              {
+                "loads": {
+                  "B": {
+                    "load": "7/4"
+                  }
+                },
+                "broken": []
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": {
+      "scene": "joint-failed",
+      "mode": "joint",
+      "rule_version": 1,
+      "seed": {
+        "front": {
+          "u": 0,
+          "l": 0
+        },
+        "back": {
+          "u": 0,
+          "l": 0
+        },
+        "anchors": {
+          "A": "3/4",
+          "B": "3/2"
+        }
+      }
+    },
+    "steps": [
+      {
+        "command": "tick",
+        "args": {
+          "e": 8,
+          "f": "1/2",
+          "vent": false
+        },
+        "checks": {
+          "entries": {
+            "thermal": [
+              {
+                "conduction": "1/4",
+                "front": {
+                  "u": "15/4"
+                },
+                "back": {
+                  "u": "1/4"
+                }
+              }
+            ],
+            "connection": [
+              {
+                "demand": "7/4"
+              }
+            ],
+            "rounds": [
+              {
+                "loads": {
+                  "A": {
+                    "load": "7/8"
+                  },
+                  "B": {
+                    "load": "7/8"
+                  }
+                },
+                "broken": [
+                  "A"
+                ]
+              },
+              {
+                "loads": {
+                  "B": {
+                    "load": "7/4"
+                  }
+                },
+                "broken": [
+                  "B"
+                ]
+              }
+            ]
+          },
+          "state": "HOLD"
+        },
+        "rollback": true
+      },
+      {
+        "command": "tick",
+        "args": {
+          "e": 8,
+          "f": "1/2",
+          "vent": false
+        },
+        "error": "HOLD"
+      },
+      {
+        "command": "tick",
+        "args": {
+          "e": 0,
+          "f": 1,
+          "vent": false
+        },
+        "checks": {
+          "entries": {
+            "thermal": [
+              {
+                "front": {
+                  "u": "679/256"
+                },
+                "back": {
+                  "u": "105/256"
+                }
+              }
+            ],
+            "connection": [
+              {
+                "demand": "287/256"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "command": "anchor replace",
+        "args": {
+          "slot": "A",
+          "capacity": "3/4"
+        }
+      },
+      {
+        "command": "anchor replace",
+        "args": {
+          "slot": "B",
+          "capacity": "3/2"
+        }
+      },
+      {
+        "command": "reset",
+        "args": {},
+        "checks": {
+          "state": "READY",
+          "entries": {
+            "maintenance": [
+              {
+                "loads": {
+                  "A": {
+                    "load": "287/512"
+                  },
+                  "B": {
+                    "load": "287/512"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": {
+      "scene": "anchor-failed",
+      "mode": "anchor",
+      "rule_version": 1,
+      "seed": {
+        "anchors": {
+          "A": "3/4",
+          "B": "3/2"
+        }
+      }
+    },
+    "steps": [
+      {
+        "command": "anchor tick",
+        "args": {
+          "theta_front": "15/16",
+          "theta_back": "1/16",
+          "chip": false
+        },
+        "checks": {
+          "state": "HOLD",
+          "entries": {
+            "connection": [
+              {
+                "demand": "7/4"
+              }
+            ],
+            "rounds": [
+              {
+                "loads": {
+                  "A": {
+                    "load": "7/8"
+                  },
+                  "B": {
+                    "load": "7/8"
+                  }
+                },
+                "broken": [
+                  "A"
+                ]
+              },
+              {
+                "loads": {
+                  "B": {
+                    "load": "7/4"
+                  }
+                },
+                "broken": [
+                  "B"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": {
+      "scene": "radiation-clear",
+      "mode": "radiation",
+      "rule_version": 1,
+      "seed": {}
+    },
+    "steps": [
+      {
+        "command": "radiation tick",
+        "args": {
+          "e": 8,
+          "f": "1/2",
+          "h": 2,
+          "u": 0
+        },
+        "checks": {
+          "entries": {
+            "radiation": [
+              {
+                "incidence": "4",
+                "q": "4",
+                "r": "0",
+                "bypass": "4",
+                "overflow": "0",
+                "state": "CLEAR"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": {
+      "scene": "radiation-saturated",
+      "mode": "radiation",
+      "rule_version": 1,
+      "seed": {}
+    },
+    "steps": [
+      {
+        "command": "radiation tick",
+        "args": {
+          "e": 8,
+          "f": 1,
+          "h": 2,
+          "u": 0
+        },
+        "checks": {
+          "entries": {
+            "radiation": [
+              {
+                "incidence": "8",
+                "q": "4",
+                "r": "0",
+                "bypass": "0",
+                "overflow": "4",
+                "state": "SATURATED"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": {
+      "scene": "lining-open",
+      "mode": "lining",
+      "rule_version": 1,
+      "seed": {
+        "front": {
+          "u": 12,
+          "l": 2
+        },
+        "back": {
+          "u": 0,
+          "l": 0
+        }
+      }
+    },
+    "steps": [
+      {
+        "command": "lining tick",
+        "args": {
+          "q": 0,
+          "r": 3,
+          "vent": true
+        },
+        "checks": {
+          "entries": {
+            "thermal": [
+              {
+                "r": "3",
+                "conduction": "9/16",
+                "evaporation": [
+                  "71/64",
+                  "0"
+                ],
+                "migration": "71/256",
+                "condensation": [
+                  "0",
+                  "71/256"
+                ],
+                "back": {
+                  "u": "143/128"
+                },
+                "exhaust": "213/256",
+                "pressure": "0",
+                "front": {
+                  "h": "2"
+                },
+                "chip": false
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": {
+      "scene": "lining-closed",
+      "mode": "lining",
+      "rule_version": 1,
+      "seed": {
+        "front": {
+          "u": 12,
+          "l": 2
+        },
+        "back": {
+          "u": 0,
+          "l": 0
+        }
+      }
+    },
+    "steps": [
+      {
+        "command": "lining tick",
+        "args": {
+          "q": 0,
+          "r": 3,
+          "vent": false
+        },
+        "checks": {
+          "entries": {
+            "thermal": [
+              {
+                "r": "3",
+                "conduction": "9/16",
+                "evaporation": [
+                  "71/64",
+                  "0"
+                ],
+                "migration": "71/256",
+                "condensation": [
+                  "0",
+                  "71/256"
+                ],
+                "back": {
+                  "u": "143/128"
+                },
+                "exhaust": "0",
+                "pressure": "213/256",
+                "front": {
+                  "h": "1",
+                  "u": "199/64",
+                  "l": "57/128",
+                  "v": "213/512"
+                },
+                "chip": true
+              }
+            ],
+            "fragments": [
+              {
+                "h": "1",
+                "u": "199/64",
+                "l": "57/128",
+                "v": "213/512"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": {
+      "scene": "anchor-detach",
+      "mode": "anchor",
+      "rule_version": 1,
+      "seed": {
+        "anchors": {
+          "A": 8,
+          "B": 8
+        }
+      }
+    },
+    "steps": [
+      {
+        "command": "anchor tick",
+        "args": {
+          "theta_front": "199/128",
+          "theta_back": "143/512",
+          "chip": true
+        },
+        "checks": {
+          "entries": {
+            "connection": [
+              {
+                "detached": true,
+                "anchors": {
+                  "A": {
+                    "state": "DETACHED"
+                  }
+                }
+              }
+            ],
+            "rounds": [
+              {
+                "loads": {
+                  "B": {
+                    "load": "653/256"
+                  }
+                },
+                "broken": []
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]
